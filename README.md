@@ -10,6 +10,8 @@ Please [open an issue](../../issues) in this repository to report a bug,
 ask a question, or request a feature. Search existing issues first in case
 your question has already been answered.
 
+Read the [privacy policy](https://fqx.github.io/BABANE-support/privacy/).
+
 ## FAQ
 
 **Where do the translation models come from?**
